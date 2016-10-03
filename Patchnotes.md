@@ -1,5 +1,3 @@
-# Patchnotes
-
 ## **FishEco** [v0.2](https://www.dropbox.com/s/ois3wy84ypzt7ni/FOIDS%20v0.2.jar?dl=1) 2016/10/03
 
 * Background texture randomly generates with Simplex Noise.
