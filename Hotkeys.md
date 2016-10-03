@@ -1,5 +1,3 @@
-##Hotkeys
-
 H : Toggle fish hurtbox
 
 O : Toggle fish origin
